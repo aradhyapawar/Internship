@@ -1,66 +1,115 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me</title>
+
+    <title>About Me | Aradhya Pawar</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <!-- Main About Me Section -->
-    <section>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="projects.html"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                <li><a href="Skills.html"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="education.html"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="about.html" class="active"><i class="fa-solid fa-user"></i> About Me</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
 
-        <h1 align="center">About Me</h1>
+        </nav>
+    </header>
+    <!-- Main Section -->
+    <main>
+        <section class="about-section">
+            <div class="about-heading">
+                <p class="subtitle">GET TO KNOW ME</p>
+                <h1>About Me</h1>
+                <p>
+                    Learn more about my education, experience,
+                    interests, and career aspirations.
+                </p>
+            </div>
+            <div class="about-container">
+                <!-- Profile Image Section -->
+                <div class="about-image">
+                    <img src="assert/portfolio.jpeg"alt="Aradhya Pawar Profile Image">
+                    <h2>Aradhya Pawar</h2>
+                    <p>MCA Student | Aspiring Java Developer</p>
+                </div>
+                <!-- About Content -->
+                <div class="about-content">
+                    <!-- Introduction -->
+                    <article class="about-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-user"></i>
+                        </div>
+                        <h2>Introduction</h2>
+                        <p>
+                            Hello! I am Aradhya Pawar, an MCA student
+                            at ASM NextGen Technical Campus. I have a
+                            strong interest in Java Development and
+                            have gained knowledge in Java, Python,
+                            SQL, HTML, CSS, and JavaScript.
+                            I enjoy learning new technologies and
+                            developing my programming skills.
+                        </p>
+                    </article>
+                    <!-- Learning Experience -->
+                    <article class="about-card">
 
-        <!-- Introduction Article -->
-        <article>
-            <h2>Introduction</h2>
-            <p>
-                Hello! I am Aradhya Pawar, an MCA student at ASM NextGen
-                Technical Campus. I have a strong interest in Java
-                Development and have gained knowledge in Java, Python,
-                SQL, HTML, CSS, and JavaScript.
-                I enjoy learning new technologies and developing my
-                programming skills.
-            </p>
-        </article>
-
-        <!-- Internship and Learning Experience -->
-        <article>
-            <h2>My Learning Experience</h2>
-            <p>
-                I have completed internships in Python Programming and
-                Web Development, where I gained practical experience
-                and improved my problem-solving skills.
-                Currently, I am focusing on learning Java,
-                Object-Oriented Programming, and backend development.
-                I enjoy building projects and improving my coding
-                skills through practice.
-            </p>
-        </article>
-
-        <!-- Career Goals -->
-        <article>
-            <h2>Career Goals</h2>
-            <p>
-                I am actively seeking internship and entry-level
-                opportunities as a Java Developer, where I can learn
-                new things, gain practical experience, and grow as a
-                software developer.
-                I am passionate about coding and eager to contribute
-                to innovative projects.
-            </p>
-        </article>
-
-    </section>
-
-    <!-- Profile Image Section -->
-    <section>
-        <!-- Profile Image -->
-        <article>
-            <img src="assert/portfolio.jpeg" alt="Profile Image" width="200"height="200">
-        </article>
-    </section>
+                        <div class="about-icon">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h2>My Learning Experience</h2>
+                        <p>
+                            I have completed internships in Python
+                            Programming and Web Development, where I
+                            gained practical experience and improved
+                            my problem-solving skills.
+                            Currently, I am focusing on learning Java,
+                            Object-Oriented Programming, and backend
+                            development. I enjoy building projects
+                            and improving my coding skills through
+                            practice.
+                        </p>
+                    </article>
+                    <!-- Career Goals -->
+                    <article class="about-card">
+                        <div class="about-icon">
+                            <i class="fa-solid fa-bullseye"></i>
+                        </div>
+                        <h2>Career Goals</h2>
+                        <p>
+                            I am actively seeking internship and
+                            entry-level opportunities as a Java
+                            Developer, where I can learn new things,
+                            gain practical experience, and grow as a
+                            software developer.
+                            I am passionate about coding and eager
+                            to contribute to innovative projects.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aradhya Pawar. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>

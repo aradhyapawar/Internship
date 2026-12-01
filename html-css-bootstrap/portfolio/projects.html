@@ -1,69 +1,132 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Projects</title>
+    <title>My Projects </title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Main section for displaying projects -->
-    <section>
-
-        <h1 align="center">My Projects</h1>
-        <p>Here are some of my projects:</p>
-
-        <!-- First Project -->
-        <article>
-            <h2>AI Placement Support System</h2>
-            <ul>
-                <li>Technologies Used: Python, Flask, SQLite, HTML, CSS, JavaScript, AI API</li>
-
-                <li>
-                    Project Description: Developed an AI-based placement
-                    support system that analyzes resumes, identifies skills,
-                    provides improvement suggestions, creates personalized
-                    preparation roadmaps, and matches students with suitable
-                    job opportunities.
-                </li>
-                <li>
-                    Project Link:<a href="https://github.com/aradhyapawar/Ai-placement-support.git" target="_blank">GitHub Repository</a>
-                </li>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="projects.html" class="active"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                <li><a href="Skills.html"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="education.html"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-user"></i> About Me</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
             </ul>
-        </article>
 
-        <!-- Second Project -->
-        <article>
-            <h2>Online Job Portal</h2>
-            <ul>
-                <li>Technologies Used: JSP, Servlet, MySQL</li>
-                <li>
-                    Project Description: Developed a job portal where users
-                    can register, log in, search for jobs, and apply.
-                    Admin can post and manage job listings and view applicant
-                    details through a user-friendly dashboard.
-                </li>
-                <li>
-                    Project Link:<a href="https://github.com/yourusername/online-job-portal" target="_blank">GitHub Repository</a>
-                </li>
-            </ul>
-        </article>
+        </nav>
+    </header>
+    <!-- Projects Section -->
+    <main>
 
-        <!-- Third Project -->
-        <article>
-            <h2>College Fees Management System</h2>
-            <ul>
-                <li>Technologies Used: HTML, CSS, PHP, MySQL</li>
-                <li>
-                    Project Description: Built a system to manage student
-                    fee details and payment records. The system allows
-                    admin-level control for fee updates and access to
-                    payment information.
-                </li>
-                <li>
-                    Project Link:<a href="https://github.com/yourusername/college-fees-management-system" target="_blank">GitHub Repository</a>
-                </li>
-            </ul>
-        </article>
-    </section>
+        <section class="projects-section">
+
+            <div class="section-heading">
+                <p class="subtitle">MY WORK</p>
+                <h2>My Projects</h2>
+                <p>
+                    Here are some of the projects I have developed
+                    using different technologies and programming languages.
+                </p>
+            </div>
+            <!-- Project Cards -->
+            <div class="project-container">
+                <!-- Project 1 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-robot"></i>
+                    </div>
+                    <h3>AI Placement Support System</h3>
+                    <p class="project-description">
+                        Developed an AI-based placement support system
+                        that analyzes resumes, identifies skills,
+                        provides improvement suggestions, creates
+                        personalized preparation roadmaps, and matches
+                        students with suitable job opportunities.
+                    </p>
+                    <div class="tech-stack">
+                        <span>Python</span>
+                        <span>Flask</span>
+                        <span>SQLite</span>
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>AI API</span>
+                    </div>
+                    <a href="https://github.com/aradhyapawar/Ai-placement-support.git"
+                    target="_blank" rel="noopener noreferrer" class="project-link">
+                        <i class="fa-brands fa-github"></i>
+                        View on GitHub
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </article>
+                <!-- Project 2 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-briefcase"></i>
+                    </div>
+                    <h3>Online Job Portal</h3>
+                    <p class="project-description">
+                        Developed an online job portal where users
+                        can register, log in, search for jobs, and apply.
+                        Admin can post and manage job listings and
+                        view applicant details through a user-friendly
+                        dashboard.
+                    </p>
+                    <div class="tech-stack">
+                        <span>JSP</span>
+                        <span>Servlet</span>
+                        <span>MySQL</span>
+                        <span>Java</span>
+                    </div>
+                    <a href="https://github.com/aradhyapawar/online-job-portal"
+                    target="_blank" rel="noopener noreferrer" class="project-link">
+                        <i class="fa-brands fa-github"></i>
+                        View on GitHub
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </article>
+                <!-- Project 3 -->
+                <article class="project-card">
+                    <div class="project-icon">
+                        <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <h3>College Fees Management System</h3>
+                    <p class="project-description">
+                        Built a college fees management system to manage
+                        student fee details and payment records.
+                        The system allows administrators to update fees
+                        and access payment information.
+                    </p>
+                    <div class="tech-stack">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>PHP</span>
+                        <span>MySQL</span>
+                    </div>
+                    <a href="https://github.com/aradhyapawar/college-fees-management-system"
+                    target="_blank" rel="noopener noreferrer" class="project-link">
+                        <i class="fa-brands fa-github"></i>
+                        View on GitHub
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </article>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aradhya Pawar. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>

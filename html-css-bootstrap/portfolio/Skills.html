@@ -4,85 +4,184 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Skills</title>
+    <title>My Skills | Aradhya Pawar</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Main Skills Section -->
-    <section>
-
-        <h1>Skills</h1>
-        <p>Here are some of my skills:</p>
-
-        <!-- Technical Skills Article -->
-        <article>
-            <h2>Technical Skills</h2>
-
-            <ul>
-                <li>Programming Languages: Java, Python, SQL</li>
-                <li>Web Development: HTML, CSS, JavaScript</li>
-                <li>Frameworks: Spring Boot, Flask</li>
-                <li>Database Management: MySQL, SQLite</li>
-                <li>Version Control: Git, GitHub</li>
-                <li>Problem Solving and Algorithms</li>
-                <li>Object-Oriented Programming (OOP)</li>
-                <li>Backend Development</li>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="projects.html"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                <li><a href="Skills.html" class="active"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="education.html"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-user"></i> About Me</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
             </ul>
-        </article>
-        <!-- Skills Description Article -->
-        <article>
-            <h2>Skills Development</h2>
+
+        </nav>
+    </header>
+
+    <!-- Main Skills Section -->
+    <main>
+
+        <section class="skills-section">
+
+            <!-- Section Heading -->
+            <div class="section-heading">
+                <p class="subtitle">MY EXPERTISE</p>
+
+                <h2>My Skills</h2>
+
+                <p>
+                    Here are the technical skills and technologies
+                    I have learned and worked with.
+                </p>
+            </div>
+
+            <!-- Skills Container -->
+            <div class="skills-container">
+
+                <!-- Programming Languages -->
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <h3>Programming Languages</h3>
+
+                    <div class="skill-tags">
+                        <span>Java</span>
+                        <span>Python</span>
+                        <span>SQL</span>
+                    </div>
+
+                </article>
+
+                <!-- Web Development -->
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+
+                    <h3>Web Development</h3>
+
+                    <div class="skill-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </article>
+
+                <!-- Frameworks -->
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+
+                    <h3>Frameworks</h3>
+
+                    <div class="skill-tags">
+                        <span>Spring Boot</span>
+                        <span>Flask</span>
+                    </div>
+
+                </article>
+
+                <!-- Database -->
+                <article class="skill-card">
+
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+
+                    <h3>Database Management</h3>
+
+                    <div class="skill-tags">
+                        <span>MySQL</span>
+                        <span>SQLite</span>
+                    </div>
+
+                </article>
+                <!-- Version Control -->
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-brands fa-github"></i>
+                    </div>
+                    <h3>Version Control</h3>
+                    <div class="skill-tags">
+                        <span>Git</span>
+                        <span>GitHub</span>
+                    </div>
+                </article>
+                <!-- Other Skills -->
+                <article class="skill-card">
+                    <div class="skill-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+                    <h3>Core Concepts</h3>
+                    <div class="skill-tags">
+                        <span>Problem Solving</span>
+                        <span>Algorithms</span>
+                        <span>OOP</span>
+                        <span>Backend Development</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section class="development-section">
+            <div class="development-content">
+                <div class="development-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </div>
+                <h2>Continuous Learning & Development</h2>
+                <p>
+                    These skills have been developed through coursework,
+                    internships, and personal projects. I am continuously
+                    learning and improving my technical abilities to stay
+                    updated with the latest technologies and best practices
+                    in software development.
+                </p>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="skills-contact">
+            <h2>Let's Connect</h2>
             <p>
-                These skills have been developed through coursework,
-                internships, and personal projects. I am continuously
-                learning and improving my skills to stay updated with
-                the latest technologies and best practices in software
-                development.
+                Feel free to reach out to me for collaboration,
+                opportunities, or any questions about my skills.
             </p>
-        </article>
-
-    </section>
-
-    <!-- Contact Information Section -->
-    <section>
-
-        <h2>Contact Information</h2>
-
-        <p>
-            Feel free to reach out to me for collaboration or if you
-            have any questions about my skills and experience.
-        </p>
-
-        <!-- Email Address -->
-        <article>
-            <p>
-                Contact:
+            <div class="contact-links">
                 <a href="mailto:aradhya.pawar@example.com">
-                    aradhya.pawar@example.com
+                    <i class="fa-solid fa-envelope"></i>
+                    Email
                 </a>
-            </p>
-        </article>
-
-        <!-- LinkedIn Profile -->
-        <article>
-            <p>
-                LinkedIn:
-                <a href="https://www.linkedin.com/in/aradhya-pawar"target="_blank">
-                    LinkedIn Profile
+                <a href="https://www.linkedin.com/in/aradhya-pawar"
+                target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-linkedin"></i>
+                    LinkedIn
                 </a>
-            </p>
-        </article>
-
-        <!-- GitHub Profile -->
-        <article>
-            <p>
-                GitHub:
-                <a href="https://github.com/aradhya-pawar"target="_blank">
-                    GitHub Profile
+                <a href="https://github.com/aradhya-pawar"
+                target="_blank" rel="noopener noreferrer">
+                    <i class="fa-brands fa-github"></i>
+                    GitHub
                 </a>
-            </p>
-        </article>
-
-    </section>
-
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aradhya Pawar. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>

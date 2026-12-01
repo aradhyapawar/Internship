@@ -4,66 +4,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
 
-    <!-- Font Awesome CDN -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Portfolio</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-<!-- Navigation -->
-    <h1>My Portfolio</h1>
-    <p>Welcome to my portfolio!</p>
 
-    <nav>
-        <ul>
-            <li>
-                <i class="fa-solid fa-house"></i>
-                <a href="#index.html">Home</a>
-            </li>
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
 
-            <li>
-                <i class="fa-solid fa-diagram-project"></i>
-                <a href="projects.html">Projects</a>
-            </li>
+            <h1 align="center">Portfolio</h1>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="projects.html"><i class="fa-solid fa-folder-open"></i> Projects</a></li>
+                <li><a href="Skills.html"><i class="fa-solid fa-code"></i> Skills</a></li>
+                <li><a href="education.html"><i class="fa-solid fa-graduation-cap"></i> Education</a></li>
+                <li><a href="about.html"><i class="fa-solid fa-user"></i> About Me</a></li>
+                <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <!-- Section -->
+    <main>
+        <section class="hero">
+            <!-- Introduction -->
+            <div class="hero-content">
+                <p class="greeting">HELLO, I'M</p>
+                <h2>Aradhya Pawar</h2>
+                <h3>
+                    MCA Student | 
+                    <span>Java Developer</span>
+                </h3>
+                <p class="description">
+                    I am an MCA student at ASM NextGen Technical Campus with a strong interest in Java Development and Software Engineering. I have knowledge of Java, Python, SQL, HTML, CSS,and JavaScript. I enjoy learning new technologies and building practical projects.
+                    I have completed internships in Python Programmingand Web Development, where I developed my technical and problem-solving skills.
+                    Currently, I am focusing on Java, Object-Oriented Programming, and Backend Development.
+                </p>
+                <div class="buttons">
+                    <a href="about.html" class="btn primary-btn">
+                        More About Me
+                    </a>
+                    <a href="contact.html" class="btn secondary-btn">
+                        Contact Me
+                    </a>
+                </div>
+                <!-- Social Links -->
+                <div class="social-links">
+                    <a href="https://github.com/aradhyapawar" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/aradhya-pawar-61996a371" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:aradhyapawar05@gmail.com">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+            <!-- Profile Image -->
+            <div class="hero-image">
+                <img src="assert/portfolio.jpeg" alt="Aradhya Pawar">
+            </div>
 
-            <li>
-                <i class="fa-solid fa-code"></i>
-                <a href="Skills.html">Skills</a>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-certificate"></i>
-                <a href="certificate.html">Certificate</a>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-user"></i>
-                <a href="about.html">About Me</a>
-            </li>
-
-            <li>
-                <i class="fa-solid fa-envelope"></i>
-                <a href="contact.html">Contact</a>
-            </li>
-        </ul>
-    </nav>
-    <!-- Main Content -->
-<section>
-    <h2>Aradhya Pawar</h2>
-    <p>
-         Welcome to my portfolio! I am an MCA student at ASM NextGen Technical Campus with an interest in Java Development .
-         I have knowledge of Java, Python, SQL, HTML, CSS, and JavaScript. 
-         I enjoy learning new technologies and developing my programming skills. 
-         I have completed internships in Python Programming and Web Development, where I gained practical experience and improved my problem-solving skills. 
-         Currently, I am focusing on learning Java, Object-Oriented Programming, and backend development. 
-         I enjoy building projects and improving my coding skills through practice.
-        I am looking for internship and entry-level opportunities as a Java Developer where I can learn new things, gain practical experience, and grow as a software developer.
-    </p>
-    <img src="assert/portfolio.jpeg" alt="Profile Image" width="200" height="200">
-</section>
-    <button>
-        <a href="about.html"> More InfoSs</a>
-    </button>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Aradhya Pawar. All Rights Reserved.</p>
+    </footer>
 </body>
 </html>
