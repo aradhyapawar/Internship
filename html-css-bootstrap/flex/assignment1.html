@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 1</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        p {
+            margin: 10px 0 5px;
+        }
+        .container {
+            display: flex;
+            background-color: #002040;
+            padding: 8px;
+            margin-bottom: 5px;
+            min-height: 40px;
+        }
+        .child {
+            background-color: #087bd5;
+            color: white;
+            padding: 12px;
+            font-size: 10px;
+        }
+        .green {
+            background-color: #399b78;
+        }
+        .orange {
+            background-color: #ff851b;
+        }
+        .box1 {
+            display: flex;
+        }
+        .box2 {
+            justify-content: space-between;
+        }
+        .box3 .child {
+            flex: 1;
+        }
+        .box4 .child:first-child {
+            flex: 1;
+        }
+        .box5 .child {
+            flex: 0 0 auto;
+        }
+        .box6 .child:first-child {
+            flex: 1;
+        }
+        .box7 .child:first-child {
+            flex: 0 0 60%;
+        }
+        .box8 {
+            flex-wrap: wrap;
+        }
+        .box8 .child {
+            flex: 0 0 auto;
+        }
+        .box8 .orange {
+            flex: 1 0 100%;
+        }
+        .box9 .child {
+            flex: 1;
+        }
+        .box9 .orange {
+            flex: 2;
+        }
+        .box10 .child {
+            flex: 1;
+        }
+        .box10 .orange {
+            flex: 2;
+        }
+    </style>
+</head>
+<body>
+    <p>1.</p>
+    <div class="container box1">
+        <div class="child">child</div>
+        <div class="child">This is some longer content</div>
+        <div class="child">child</div>
+    </div>
+    <p>2.</p>
+    <div class="container box2">
+        <div class="child">child</div>
+        <div class="child">child</div>
+        <div class="child">child</div>
+    </div>
+    <p>3.</p>
+    <div class="container box3">
+        <div class="child">child</div>
+        <div class="child green">child</div>
+    </div>
+    <p>4.</p>
+    <div class="container box4">
+        <div class="child">
+            Now this is a lot of content that goes here and to be honest we should be wary of changes.
+        </div>
+        <div class="child green">child</div>
+    </div>
+    <p>5.</p>
+    <div class="container box5">
+        <div class="child">child</div>
+        <div class="child">child</div>
+        <div class="child">child</div>
+    </div>
+    <p>6.</p>
+    <div class="container box6">
+        <div class="child">child</div>
+        <div class="child orange">child</div>
+    </div>
+    <p>7.</p>
+    <div class="container box7">
+        <div class="child">
+            And this is a lot of content, okay? Okay? And this is a lot of content, okay? Okay? And this is a lot of content.
+        </div>
+        <div class="child orange">child</div>
+    </div>
+    <p>8.</p>
+    <div class="container box8">
+        <div class="child">child</div>
+        <div class="child">child</div>
+        <div class="child orange">child</div>
+    </div>
+</body>
+</html>
