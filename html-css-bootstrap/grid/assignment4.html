@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 4</title>
+    <style>
+         {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 3fr 1fr;
+            grid-template-rows: 80px 400px 60px;
+
+            grid-template-areas:
+                "header header header"
+                "navigation main aside"
+                "footer footer footer";
+            gap: 10px;
+            padding: 10px;
+        }
+        .header {
+            grid-area: header;
+            background-color: lightblue;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .navigation {
+            grid-area: navigation;
+            background-color: orange;
+            padding: 20px;
+        }
+        .main {
+            grid-area: main;
+            background-color: #ecf0f1;
+            padding: 20px;
+        }
+        .aside {
+            grid-area: aside;
+            background-color: green;
+            padding: 20px;
+        }
+        .footer {
+            grid-area: footer;
+            background-color: #47637e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h2>Dashboard Header</h2>
+        </header>
+        <nav class="navigation">
+            <h3>Navigation</h3>
+            <p>Home</p>
+            <p>Dashboard</p>
+            <p>Profile</p>
+            <p>Settings</p>
+        </nav>
+        <main class="main">
+            <h2>Main Content</h2>
+            <p>Welcome to the Dashboard</p>
+            <p>This is the main content area where you can display important information, charts, and other relevant data for the user.</p>
+        </main>
+        <aside class="aside">
+            <h3>Aside</h3>
+            <p>Notifications</p>
+            <p>Messages</p>
+            <p>Recent Activity</p>
+            <p> Quick Links</p>
+        </aside>
+        <footer class="footer">
+            <p>Copyright © 2026 Dashboard</p>
+        </footer>
+    </div>
+</body>
+</html>

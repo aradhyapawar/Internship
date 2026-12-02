@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Assignment 5</title>
+    <style>
+        {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f4f4;
+        }
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .card-content {
+            padding: 15px;
+        }
+        .card h3 {
+            color: #2c3e50;
+            margin-top: 0;
+        }
+        .card p {
+            color: #555;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <h2>Grid of Cards</h2>
+    <div class="container">
+        <div class="card">
+            <img src="assert/Artificial_Intelligence.png" alt="Technology">
+            <div class="card-content">
+                <h3>Technology</h3>
+                <p>Technology makes our daily life easier through computers, software and digital innovation.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assert/Programming.png" alt="Programming">
+            <div class="card-content">
+                <h3>Programming</h3>
+                <p>Programming helps developers create websites, applications and software solutions.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assert/Web_Development.png" alt="Web Development">
+            <div class="card-content">
+                <h3>Web Development</h3>
+                <p>Web development involves creating attractive and interactive websites using HTML, CSS and JavaScript.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assert/Cyber_Security.png" alt="Cyber Security">
+            <div class="card-content">
+                <h3>Cyber Security</h3>
+                <p>Cyber security protects computers, networks and data from digital threats and attacks.</p>
+            </div>
+        </div>
+        <div class="card">
+            <img src="assert/Artificial_Intelligence.png" alt="Artificial Intelligence">
+            <div class="card-content">
+                <h3>Artificial Intelligence</h3>
+                <p>Artificial Intelligence enables machines to perform tasks that normally require human intelligence.</p>
+            </div>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
