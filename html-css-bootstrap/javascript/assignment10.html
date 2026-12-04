@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 10: Shopping Discount</title>
+</head>
+<body>
+    <script>
+    //accept input from user
+    let totalAmount = Number(prompt("Enter total purchase amount:"));
+    // Check if total amount is greater than 100
+    if (totalAmount > 100) {
+    let discount = totalAmount * 0.10;
+    //update total amount after discount
+    totalAmount -= discount;
+    console.log("Discount Applied: 10%");
+    console.log("Discount Amount:", discount);
+    }
+    else {
+    console.log("No discount applied");
+    }
+    //display final amount after discount
+    console.log("Final Amount:", totalAmount);
+    </script>
+</body> 
+</html>

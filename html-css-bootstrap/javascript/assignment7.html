@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 7: Logical and Comparison Operations</title>
+</head>
+<body>
+    <script>
+    // Get user input for age and citizenship
+    let age = Number(prompt("Enter your age:"));
+    let citizenship = prompt("Are you a citizen? (true/false)");
+    //convert citizenship input to boolean
+    let isCitizen = citizenship.toLowerCase() === "true";
+    //check eligibility to vote
+    let eligible = (age >= 18) && (!(!isCitizen));
+    // Display results
+    console.log("Age:", age);
+    console.log("Citizenship:", isCitizen);
+    console.log("Eligible to vote:", eligible);
+    </script>
+</body>
+</html>
