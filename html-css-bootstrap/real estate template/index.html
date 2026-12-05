@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 0;
+    }
+    /* Navigation */
+    .site-navbar {
+      min-height: 72px;
+      background: #fff;
+      border-bottom: 1px solid #e4e4e4;
+      padding: 8px 30px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #444;
+      text-decoration: none;
+      font-size: 27px;
+      font-weight: 700;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 36px;
+      position: relative;
+      display: inline-block;
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      border-radius: 11px 11px 11px 2px;
+      transform: skewY(-25deg);
+    }
+
+    .brand-mark::before {
+      width: 16px;
+      height: 28px;
+      left: 0;
+      top: 6px;
+      background: #2495f5;
+    }
+
+    .brand-mark::after {
+      width: 17px;
+      height: 17px;
+      right: 0;
+      top: 1px;
+      border-radius: 50%;
+      background: #9aa9e8;
+      box-shadow: 0 19px 0 -1px #39b3b5;
+    }
+
+    .navbar-nav {
+      align-items: center;
+      gap: 26px;
+    }
+
+    .navbar-nav .nav-link {
+      color: #3f3f3f;
+      font-size: 18px;
+      padding: 8px 0 !important;
+    }
+
+    .request-btn {
+      background: var(--primary)
+      color: blue;
+      border: 0;
+      border-radius: 4px;
+      padding: 10px 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+
+    /* Main content */
+    .page-container {
+      max-width: 1500px;
+      padding: 45px 22px 30px;
+      margin: auto;
+    }
+
+    .property-heading {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      margin: 0 9px 14px;
+    }
+
+    .property-title-line {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .property-title {
+      font-size: 30px;
+      font-weight: 400;
+      margin: 0;
+    }
+
+    .property-location {
+      color: #555;
+      font-size: 15px;
+    }
+
+    .property-location i {
+      margin-right: 4px;
+    }
+
+    .price {
+      font-size: 30px;
+      font-weight: 400;
+      white-space: nowrap;
+    }
+
+    .property-badges {
+      display: flex;
+      gap: 8px;
+      margin-top: 5px;
+    }
+
+    .property-badge {
+      color: #fff;
+      font-size: 10px;
+      padding: 6px 9px;
+      border-radius: 4px;
+      display: inline-block;
+    }
+
+    .badge-rent { background: #429d8c; }
+    .badge-featured { background: #929fe1; }
+
+    .main-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 2.45fr) minmax(285px, .98fr);
+      gap: 20px;
+      align-items: start;
+    }
+    .gallery {
+      border: 2px solid var(--primary);
+      padding: 2px;
+      background: #fff;
+      min-width: 0;
+    }
+    .main-photo-wrap {
+      position: relative;
+      height: 370px;
+      overflow: hidden;
+      background: #e5e5e5;
+    }
+    .main-photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .thumbnail-strip {
+      display: flex;
+      gap: 2px;
+      height: 104px;
+      overflow: hidden;
+      background: #fff;
+      padding: 0 16px 0 15px;
+      position: relative;
+    }
+    .thumbnail {
+      flex: 1 1 0;
+      min-width: 0;
+      padding: 0;
+      border: 0;
+      background: #ddd;
+      cursor: pointer;
+      overflow: hidden;
+    }
+    .thumbnail img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: opacity .2s ease;
+    }
+    .thumbnail:hover img { opacity: .8; }
+    .gallery-next {
+      position: absolute;
+      right: 14px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 46px;
+      height: 46px;
+      border: 0;
+      border-radius: 50%;
+      background: #fff;
+      color: #111;
+      font-size: 25px;
+      display: grid;
+      place-items: center;
+      box-shadow: 0 2px 8px rgba(0,0,0,.12);
+    }
+    .inquiry-card {
+      background: #fff;
+      border-radius: 22px;
+      padding: 20px 17px;
+      min-width: 0;
+    }
+    .inquiry-title {
+      font-size: 20px;
+      font-weight: 400;
+      margin: 0 0 13px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid #dedede;
+    }
+    .agent {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 18px;
+    }
+    .agent-photo {
+      width: 54px;
+      height: 54px;
+      border-radius: 10px;
+      object-fit: cover;
+    }
+    .agent-name {
+      font-size: 15px;
+      font-weight: 700;
+      margin: 0 0 3px;
+    }
+    .agent-role {
+      color: #666;
+      font-size: 13px;
+      margin: 0;
+    }
+    .inquiry-form label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      margin: 0 0 6px;
+    }
+    .inquiry-form .form-control {
+      min-height: 36px;
+      border: 1px solid #bdbdbd;
+      border-radius: 6px;
+      font-size: 12px;
+      padding: 8px 10px;
+      margin-bottom: 12px;
+      box-shadow: none;
+    }
+    .inquiry-form .form-control:focus {
+      border-color: var(--primary);
+      box-shadow: 0 0 0 2px rgba(36,149,245,.12);
+    }
+    .inquiry-form textarea.form-control {
+      height: 65px;
+      resize: vertical;
+    }
+    .inquiry-form ::placeholder { color: #aaa; }
+    .submit-btn {
+      width: 100%;
+      color: #fff;
+      border: 0;
+      border-radius: 5px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .form-message {
+      font-size: 12px;
+      margin: 10px 0 0;
+      display: none;
+    }
+    @media (max-width: 991px) {
+      .main-layout {
+        grid-template-columns: minmax(0, 1.7fr) minmax(270px, 1fr);
+        gap: 15px;
+      }
+
+      .main-photo-wrap { height: 330px; }
+      .thumbnail-strip { height: 85px; }
+      .property-title { font-size: 25px; }
+      .price { font-size: 25px; }
+      .navbar-nav { gap: 15px; }
+    }
+    @media (max-width: 767px) {
+      .site-navbar { padding: 8px 16px; }
+      .navbar-nav {
+        align-items: flex-start;
+        gap: 4px;
+        padding: 12px 0;
+      }
+
+      .navbar-nav .nav-link { font-size: 16px; }
+      .request-btn { margin-top: 8px; }
+      .page-container { padding: 28px 14px; }
+
+      .property-heading {
+        align-items: flex-start;
+        flex-direction: column;
+        margin: 0 2px 16px;
+        gap: 10px;
+      }
+
+      .property-title { font-size: 25px; }
+      .price { font-size: 25px; }
+
+      .main-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .main-photo-wrap { height: 350px; }
+      .thumbnail-strip { height: 95px; }
+      .inquiry-card { border-radius: 15px; }
+    }
+     .property-container {
+      margin: 24px auto;
+      background: #fff;
+      border: 1px solid #1683ff;
+      border-radius: 3px;
+      overflow: hidden;
+    }
+     .property-section {
+      padding: 18px 16px 22px;
+      border-bottom: 12px solid #f7f7f7;
+    }
+    .section-heading {
+      background: #f1f1f1;
+      border-radius: 5px;
+      padding: 8px 9px;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 400;
+    }
+    .overview-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 10px;
+      padding: 0 8px;
+    }
+    .overview-item small {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 5px;
+      white-space: nowrap;
+    }
+    .overview-item strong {
+      display: block;
+      font-size: 20px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .info-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      column-gap: 20px;
+      row-gap: 14px;
+      padding: 0 8px;
+    }
+    .info-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+    .info-item strong {
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .info-item span {
+      font-size: 11px;
+      text-align: right;
+    }
+    .description {
+      padding: 0 8px;
+      font-size: 10px;
+      line-height: 1.45;
+      margin-bottom: 0;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px 10px;
+      padding: 0 2px;
+    }
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+    }
+    .feature i {
+      color: #168bff;
+      font-size: 12px;
+    }
+    .featured-section {
+      padding: 44px 5.3% 18px;
+      max-width: 1500px;
+      margin: auto;
+    }
+    .featured-heading {
+      text-align: center;
+      margin-bottom: 27px;
+    }
+    .featured-heading h1 {
+      font-size: clamp(25px, 3vw, 30px);
+      font-weight: 400;
+      margin: 0 0 5px;
+    }
+    .featured-heading p {
+      color: #858585;
+      font-size: 18px;
+      margin: 0;
+    }
+    .listing-card {
+      border: 0;
+      background: transparent;
+      height: 100%;
+    }
+    .listing-image-wrap {
+      height: 289px;
+      position: relative;
+      overflow: hidden;
+      border-radius: 11px;
+      background: #ddd;
+    }
+    .listing-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .35s ease;
+    }
+    .listing-card:hover .listing-image {
+      transform: scale(1.04);
+    }
+    .rent-label {
+      position: absolute;
+      top: 18px;
+      left: 15px;
+      background: #3b9c88;
+      color: white;
+      font-size: 10px;
+      padding: 6px 9px;
+      border-radius: 4px;
+      letter-spacing: .2px;
+    }
+    .property-meta {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      display: flex;
+      align-items: center;
+      gap: 13px;
+      padding: 8px 9px;
+      color: #fff;
+      font-size: 14px;
+      background: rgba(0, 0, 0, .55);
+    }
+    .property-meta span {
+      white-space: nowrap;
+    }
+    .property-meta i {
+      margin-right: 4px;
+      font-size: 14px;
+    }
+    .listing-title {
+      font-size: 19px;
+      font-weight: 400;
+      margin: 8px 2px 5px;
+      line-height: 1.25;
+    }
+    .listing-address {
+      color: #858585;
+      font-size: 14px;
+      margin: 0 2px;
+      white-space: nowrap;
+    }
+    .listing-address i {
+      margin-right: 3px;
+    }
+    .carousel-indicators {
+      position: static;
+      margin: 22px 0 0;
+      gap: 6px;
+      align-items: center;
+    }
+    .carousel-indicators [data-bs-target] {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      border: 0;
+      margin: 0;
+      background-color: #d8d8d8;
+      opacity: 1;
+    }
+    .carousel-indicators .active {
+      background-color: #2196f3;
+    }
+    .site-footer {
+      background: #333;
+      color: #f5f5f5;
+    }
+    .newsletter {
+      border-bottom: 1px solid #505050;
+      padding: 33px 0 28px;
+    }
+
+    .newsletter-title {
+      margin: 0;
+      font-size: 25px;
+      font-weight: 700;
+    }
+
+    .newsletter-input {
+      height: 36px;
+      border: 0;
+      border-radius: 30px;
+      padding: 0 21px;
+      font-size: 13px;
+      background: #fff;
+    }
+
+    .newsletter-input:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(36, 149, 245, .25);
+    }
+
+    .footer-main {
+      padding: 42px 0 48px;
+      border-bottom: 1px solid #505050;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .brand-symbol {
+      width: 49px;
+      height: 51px;
+      position: relative;
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .brand-symbol::before {
+      content: "";
+      position: absolute;
+      width: 21px;
+      height: 42px;
+      left: 0;
+      top: 7px;
+      background: #2495f5;
+      border-radius: 20px 20px 20px 3px;
+      transform: skewY(-24deg);
+    }
+
+    .brand-symbol::after {
+      content: "";
+      position: absolute;
+      width: 23px;
+      height: 23px;
+      right: 0;
+      top: 1px;
+      border-radius: 50%;
+      background: #9aa9e8;
+      box-shadow: 0 27px 0 -1px #39b3b5;
+    }
+
+    .brand-name {
+      color: #fff;
+      font-size: 39px;
+      line-height: 1;
+      font-weight: 700;
+      margin: 0;
+    }
+
+    .footer-description {
+      max-width: 450px;
+      font-size: 17px;
+      line-height: 1.35;
+      margin: 0;
+      color: #f0f0f0;
+    }
+
+    .footer-heading {
+      color: #fff;
+      font-size: 22px;
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+
+    .footer-links {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-links li {
+      margin-bottom: 8px;
+      font-size: 17px;
+    }
+
+    .footer-links a {
+      color: #f1f1f1;
+      text-decoration: none;
+      transition: color .2s ease;
+    }
+
+    .footer-links a::before {
+      content: "•";
+      color: #2495f5;
+      font-size: 22px;
+      line-height: 0;
+      margin-right: 9px;
+      vertical-align: -1px;
+    }
+
+    .footer-links a:hover {
+      color: #2495f5;
+    }
+
+    .copyright {
+      text-align: center;
+      padding: 19px 12px 10px;
+      font-size: 18px;
+      color: #f5f5f5;
+    }
+    .newsletter-message {
+      color: #9fe3bd;
+      font-size: 13px;
+      margin: 8px 0 0;
+      display: none;
+    }
+    </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg site-navbar">
+    <div class="container-fluid px-0">
+      <a class="brand" href="#">
+        <img src="assert/logo.jpg"
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Logo</span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="mainNavbar">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#"><i class="bi bi-geo-alt-fill me-1"></i> Explore</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+          <li class="nav-item">
+            <a class="btn request-btn" href="tel:+919012345678">
+              <i class="bi bi-telephone-fill me-2"></i>Request a call
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <main class="page-container">
+    <!-- Property title and price -->
+    <div class="property-heading">
+      <div>
+        <div class="property-title-line">
+          <h1 class="property-title">Light and Modern House</h1>
+          <span class="property-location"><i class="bi bi-geo-alt-fill"></i>Pune, Maharashtra</span>
+        </div>
+        <div class="property-badges">
+          <span class="property-badge badge-rent">FOR RENT</span>
+          <span class="property-badge badge-featured">FEATURED</span>
+        </div>
+      </div>
+      <div class="price">₹45,000/month</div>
+    </div>
+    <div class="main-layout">
+      <!-- Property image  -->
+      <section class="gallery" aria-label="Property photo gallery">
+        <div class="main-photo-wrap">
+          <img id="mainPhoto"class="main-photo"src="assert/image 4.jpg"alt="Light and modern house exterior">
+        </div>
+      </section>
+      <!-- form -->
+      <aside class="inquiry-card">
+        <h2 class="inquiry-title">Submit an inquiry</h2>
+        <div class="agent">
+          <img class="agent-photo"
+               src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=160&q=85"
+               alt="Property consultant">
+          <div>
+            <p class="agent-name">Aradhya Pawar</p>
+            <p class="agent-role">Property Consultant</p>
+          </div>
+        </div>
+        <form class="inquiry-form" id="inquiryForm">
+          <label for="name">Name</label>
+          <input class="form-control" type="text" id="name" name="name" placeholder="XYZ" required>
+          <label for="email">Email</label>
+          <input class="form-control" type="email" id="email" name="email"placeholder="email@domain.com" required>
+          <label for="phone">Phone (Optional)</label>
+          <input class="form-control" type="tel" id="phone" name="phone" placeholder="+91 xxxxxxxxxx">
+          <label for="message">Message</label>
+          <textarea class="form-control" id="message" name="message" placeholder="Please Enter Your Message" required></textarea>
+          <button class="submit-btn" type="submit">Submit</button>
+          </p>
+        </form>
+      </aside>
+    </div>
+    </main>
+  <main class="property-container">
+    <section class="property-section">
+      <h2 class="section-heading">Overview</h2>
+
+      <div class="overview-grid">
+        <div class="overview-item">
+          <small>Property Type</small>
+          <strong>Shared House</strong>
+        </div>
+        <div class="overview-item">
+          <small>Year Built</small>
+          <strong>2020</strong>
+        </div>
+        <div class="overview-item">
+          <small>Size (m2)</small>
+          <strong><i class="bi bi-rulers"></i> 1950</strong>
+        </div>
+        <div class="overview-item">
+          <small>Bedrooms</small>
+          <strong><i class="bi bi-house-door"></i> 6</strong>
+        </div>
+        <div class="overview-item">
+          <small>Bathrooms</small>
+          <strong><i class="bi bi-shower"></i> 3</strong>
+        </div>
+        <div class="overview-item">
+          <small>Garage</small>
+          <strong><i class="bi bi-house"></i> 2</strong>
+        </div>
+      </div>
+    </section>
+    <section class="property-section">
+      <h2 class="section-heading">Address</h2>
+
+      <div class="info-row">
+        <div class="info-item">
+          <strong>Address</strong>
+          <span>123 Main Street </span>
+        </div>
+        <div class="info-item">
+          <strong>Zip/Postal Code</strong>
+          <span>411014</span>
+        </div>
+        <div class="info-item">
+          <strong>City</strong>
+          <span>pimpri chinchwad</span>
+        </div>
+        <div class="info-item">
+          <strong>Area</strong>
+          <span>pune</span>
+        </div>
+        <div class="info-item">
+          <strong>State/county</strong>
+          <span> Maharashtra </span>
+        </div>
+        <div class="info-item">
+          <strong>Country</strong>
+          <span>India</span>
+        </div>
+      </div>
+    </section>
+    <section class="property-section">
+      <h2 class="section-heading">Description</h2>
+      <p class="description">
+        property is located in a prime area of the city, offering easy access to local amenities and public transportation. The spacious layout includes multiple bedrooms and bathrooms, making it ideal for families or shared living arrangements. The property also features a modern kitchen, a cozy living area, and a beautiful outdoor space perfect for entertaining guests.
+      </p>
+    </section>
+    <section class="property-section">
+      <h2 class="section-heading">Details</h2>
+
+      <div class="info-row">
+        <div class="info-item">
+          <strong>Property ID</strong>
+          <span>p12345</span>
+        </div>
+        <div class="info-item">
+          <strong>Property Size</strong>
+          <span>1950 m²</span>
+        </div>
+        <div class="info-item">
+          <strong>Property Type:</strong>
+          <span>Shared House</span>
+        </div>
+        <div class="info-item">
+          <strong>Property Status</strong>
+          <span>For Rent</span>
+        </div>
+        <div class="info-item">
+          <strong>Bedrooms</strong>
+          <span>6</span>
+        </div>
+        <div class="info-item">
+          <strong>Bathrooms</strong>
+          <span>3</span>
+        </div>
+      </div>
+    </section>
+    <section class="property-section border-0">
+      <h2 class="section-heading">Features</h2>
+      <div class="features-grid">
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Air Conditioning</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Shared gym</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> TV Cable</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> External Yard</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Kitchen Appliances</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Washer</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Dryer</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Outdoor Shower</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Gym</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Two Refrigerators</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Laundry</div>
+        <div class="feature"><i class="bi bi-check-circle-fill"></i> Club House</div>
+      </div>
+    </section>
+     <section class="featured-section">
+    <div class="featured-heading">
+      <h1>Featured Listings</h1>
+      <p>Browse our wide range of featured properties.</p>
+    </div>
+
+    <div id="featuredListings" class="carousel slide" data-bs-ride="false">
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"src="assert/image1.jpg"alt="Large modern white house">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>3</span>
+                    <span><i class="bi bi-shower"></i>2</span>
+                    <span><i class="bi bi-rulers"></i>1950 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Light And Modern House</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"src="assert/image2.jpg"  alt="Warm modern family house">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>3</span>
+                    <span><i class="bi bi-shower"></i>2</span>
+                    <span><i class="bi bi-rulers"></i>1950 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Light And Modern House</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"src="assert/image3.jpg"alt="Contemporary white house with lawn">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>3</span>
+                    <span><i class="bi bi-shower"></i>2</span>
+                    <span><i class="bi bi-rulers"></i>1950 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Light And Modern House</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <div class="row g-4">
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"alt="Modern home exterior">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>4</span>
+                    <span><i class="bi bi-shower"></i>3</span>
+                    <span><i class="bi bi-rulers"></i>2100 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Beautiful Family House</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=85"alt="Contemporary home">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>3</span>
+                    <span><i class="bi bi-shower"></i>2</span>
+                    <span><i class="bi bi-rulers"></i>1800 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Contemporary Family Home</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6">
+              <article class="listing-card">
+                <div class="listing-image-wrap">
+                  <img class="listing-image"
+                       src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=85"
+                       alt="Stylish modern house">
+                  <span class="rent-label">FOR RENT</span>
+                  <div class="property-meta">
+                    <span><i class="bi bi-bed-fill"></i>5</span>
+                    <span><i class="bi bi-shower"></i>3</span>
+                    <span><i class="bi bi-rulers"></i>2300 m2</span>
+                  </div>
+                </div>
+                <h2 class="listing-title">Stylish Modern House</h2>
+                <p class="listing-address"><i class="bi bi-geo-alt-fill"></i>411014</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#featuredListings" data-bs-slide-to="0"
+                class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#featuredListings" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+      </div>
+    </div>
+  </section>
+  </main>
+  <footer class="site-footer">
+    <section class="newsletter">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-md-6">
+            <h2 class="newsletter-title">Newsletter</h2>
+          </div>
+          <div class="col-md-6">
+            <form id="newsletterForm">
+              <input type="email"class="form-control newsletter-input"id="newsletterEmail"placeholder="Enter your email"aria-label="Enter your email"required>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer-->
+    <section class="footer-main">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6 col-md-12">
+            <div class="footer-brand">
+              <span class="brand-symbol" aria-hidden="true"></span>
+              <h2 class="brand-name">Logo</h2>
+            </div>
+            <p class="footer-description">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quibusdam, magnam earum, provident explicabo voluptatibus minima magni at error fugit consequatur iure sit ea optio debitis necessitatibus eligendi ad non libero?</p>
+          </div>
+          <div class="col-4 col-lg-2 col-md-4">
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Properties</a></li>
+              <li><a href="#">For Rent</a></li>
+              <li><a href="#">For Sale</a></li>
+            </ul>
+          </div>
+            <div class="col-4 col-lg-2 col-md-4">
+            <h3 class="footer-heading">Services</h3>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Properties</a></li>
+              <li><a href="#">For Rent</a></li>
+              <li><a href="#">For Sale</a></li>
+            </ul>
+          </div>
+          <div class="col-4 col-lg-2 col-md-4">
+            <h3 class="footer-heading">Contact</h3>
+            <ul class="footer-links">
+              <li><a href="#">Home</a></li>
+              <li><a href="#">Properties</a></li>
+              <li><a href="#">For Rent</a></li>
+              <li><a href="#">For sale</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="copyright">
+      &copy; Properties All rights reserved
+    </div>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
