@@ -1,84 +1,194 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Naatural Icecream</title>
-    <link rel="stylesheet" href="./style.css">
-    <!-- fontawesom cdn  -->
-     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <meta name="description" content="Naturals Ice Cream - Original flavour, naturally made.">
+    <title>Naturals Ice Cream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
-
 <body>
-    <nav>
-        <div class="navbar">
-            <div class="navList">
-                <a href="#" class="navItem">HOME</a>
-            </div>
-            <div class="navList">
-                <a href="#" class="navItem">TREE TO TREAT</a>
-            </div>
-            <div class="navList">
-                <a href="#" class="navItem">LEGACY</a>
-            </div>
-            <div class="navList">
-                <a href="#" class="navItem">PRODUCTS</a>
-            </div>
-            <div class="navList">
-                <a href="#" class="navItem">MALAI MAGIC</a>
-            </div>
-            <div class="navList">
-                <a href="#" class="navItem">STORE LOCATOR</a>
-            </div>
 
-        </div>
-    </nav>
-    <header>
-        <img src="./asserts/header.jpg" alt="">
+    <header class="topbar">
+        <a class="brand" href="#home" aria-label="Naturals home">NATURALS</a>
+        <button class="menu-toggle" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+        <nav class="nav" id="nav">
+            <a href="#home">Tree To Treat</a>
+            <a href="#legacy">Legacy</a>
+            <a href="#products">Products</a>
+            <a href="#malai">Malai Magic</a>
+            <a href="#franchise">Franchise Queries</a>
+            <a href="#footer">Store Locator</a>
+        </nav>
     </header>
-    <section id="franchies">
-        <div class="franchiesSection">
-        <img src="./assets/franchies.jpeg" alt="franchies">
-        </div>
-    </section>
 
+    <main id="home">
 
-    <section id="Ingredient_story1">
-        <div class="INGREDIENT_STORY">
-            <h1>INGREDIENT STORY</h1>
-            <div class="rowIngStory">
-                <div class="col">
-                    <div class="iconIngStory">
+        <section class="hero" aria-label="Featured Naturals slideshow">
+            <div class="slides">
+                <div class="slide active">
+                    <img src="asserts/header.jpg" alt="Naturals Ice Cream Banner1">
+                </div>
+
+                <div class="slide">
+                    <img src="asserts/header2.png" alt="Naturals Ice Cream Banner2">
+                </div>
+
+                <div class="slide">
+                    <img src="asserts/header3.png" alt="Naturals Ice Cream Banner3">
+                </div>
+            </div>
+
+            <button class="slide-arrow previous" id="prev" aria-label="Previous slide">‹</button>
+            <button class="slide-arrow next" id="next" aria-label="Next slide">›</button>
+
+            <div class="slide-dots" aria-label="Choose a slide">
+                <button class="dot active" aria-label="Show slide 1"></button>
+                <button class="dot" aria-label="Show slide 2"></button>
+                <button class="dot" aria-label="Show slide 3"></button>
+            </div>
+        </section>
+
+        <section class="products section-padding" id="products">
+            <h2 class="section-title">SEASONAL BEST</h2>
+
+            <div class="product-grid">
+                <article class="product-card">
+                    <img src="asserts/mango.jpg" alt="Mango ice cream">
+                    <div class="product-info">
+                        <h3>MANGO ICE CREAM</h3>
+                        <a class="buy-button" href="#order">BUY</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="asserts/sitaphal.jpg" alt="Sitaphal ice cream">
+                    <div class="product-info">
+                        <h3>SITAPHAL ICE CREAM</h3>
+                        <a class="buy-button" href="#order">BUY</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="asserts/Orange Pistachio.jpg" alt="Orange pistachio ice cream">
+                    <div class="product-info">
+                        <h3>ORANGE PISTACHIO ICE CREAM</h3>
+                        <a class="buy-button" href="#order">BUY</a>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <img src="asserts/kala-jamun.jpg" alt="Kala jamun ice cream">
+                    <div class="product-info">
+                        <h3>KALA JAMUN</h3>
+                        <a class="buy-button" href="#order">BUY</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="ingredients section-padding" id="malai">
+            <h2 class="section-title">INGREDIENT STORY</h2>
+
+            <div class="ingredient-grid">
+                <article class="ingredient">
+                    <div class="ingredient-icon">
                         <i class="fa-solid fa-bottle-droplet"></i>
                     </div>
-                    <h2>1. MILK</h2>
-                    <p>
-                        The milk that goes into Naturals ice cream comes from the same vendor for over four decades now.
-                        This makes our ice creams rich, creamy and most importantly, consistent.</p>
-                </div>
-                <div class="col">
-                    <div class="iconIngStory">
+                    <h3>1. MILK</h3>
+                    <p>The milk that goes into Naturals ice cream comes from the same vendor for over four decades now. This makes our ice creams rich, creamy and most importantly, consistent.</p>
+                </article>
+
+                <article class="ingredient">
+                    <div class="ingredient-icon">
                         <i class="fa-solid fa-apple-whole"></i>
                     </div>
-                    <h2>2. FRUITS</h2>
-                    <p>
-                        Fruit is in the DNA of Naturals Ice Cream. It’s what makes our ice creams unique and original.
-                        We go to great lengths to source fresh fruits only from their most popular locations.</p>
-                </div>
-                <div class="col">
-                    <div class="iconIngStory">
+                    <h3>2. FRUITS</h3>
+                    <p>Fruit is in the DNA of Naturals Ice Cream. We go to great lengths to source fresh fruits only from their most popular locations.</p>
+                </article>
+
+                <article class="ingredient">
+                    <div class="ingredient-icon">
                         <i class="fa-solid fa-spoon"></i>
                     </div>
-                    <h2> 3. SUGAR</h2>
-                    <p>
-                        We use pharma sugar, which is so fine and pure that it’s certified to be used even in medicines.
-                        Because we make sure only the best makes its way into our scoops.</p>
+                    <h3>3. SUGAR</h3>
+                    <p>We use pharma sugar, which is so fine and pure that it is certified to be used even in medicines. Only the best makes its way into our scoops.</p>
+                </article>
+            </div>
+
+            <div class="milk-wave" aria-hidden="true"></div>
+        </section>
+
+        <section class="franchise section-padding" id="franchise">
+            <div class="franchise-banner">
+                <img src="asserts/franchise.jpg" alt="Fresh coconuts being harvested">
+            </div>
+        </section>
+
+        <section class="story section-padding">
+            <div class="story-grid">
+                <div class="story-card">
+                    <img src="asserts/trees-joy (1).jpg" alt="Trees give joy">
+                </div>
+
+                <div class="story-card">
+                    <img src="asserts/small-batches.jpg" alt="Made only in small batches">
                 </div>
             </div>
-        </div>
-        <div class="INGREDIENT_STORY_IMG"></div>
-    </section>
-</body>
+        </section>
 
+        <section class="order-section" id="order">
+            <a class="order-button" href="#products">Order Now</a>
+            <h2>Also available on</h2>
+
+            <div class="platforms">
+                <span>SWIGGY</span>
+                <span class="zomato">zomato</span>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="footer-grid">
+            <div>
+                <h3>CONTACT US</h3>
+                <p></p>
+                <p>customercare@naturalicecreams.in</p>
+                <p>+91 123456789</p>
+            </div>
+
+            <div>
+                <h3>ABOUT NATURALS</h3>
+                <a href="#legacy">Tree To Treat</a>
+                <a href="#legacy">Our Legacy</a>
+                <a href="#franchise">Franchise Queries</a>
+            </div>
+
+            <div>
+                <h3>OTHERS</h3>
+                <a href="#footer">Artist Collaboration</a>
+                <a href="#footer">Store Locator</a>
+                <a href="#footer">Careers</a>
+                <a href="#footer">Blogs</a>
+            </div>
+
+            <div>
+                <h3>SHOP</h3>
+                <a href="#products">Seasonal</a>
+                <a href="#products">Malai</a>
+                <a href="#products">Dry Fruit</a>
+                <a href="#products">Chocolate</a>
+            </div>
+        </div>
+
+        <p class="copyright">© 2026 Naturals Ice Cream.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
 </html>
