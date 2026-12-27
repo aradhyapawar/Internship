@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #f4f6f9;
+    padding: 40px 20px;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+    color: #333;
+    font-size: 26px;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+button {
+    padding: 11px 18px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.input-section button {
+    background: #0875dc;
+}
+
+#message {
+    min-height: 22px;
+    color: #dc2626;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.filter-buttons {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.even-btn {
+    background: #198754;
+}
+
+.odd-btn {
+    background: #ffc107;
+    color: #333;
+}
+
+.clear-btn {
+    background: #dc3545;
+}
+
+.original-section {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+.original-section h3 {
+    background: #0875dc;
+    color: white;
+    padding: 12px;
+    font-size: 16px;
+}
+
+.number-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    min-height: 50px;
+    color: #666;
+}
+
+.number-item {
+    background: #e9ecef;
+    color: #333;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.result-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.result-box {
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.result-box h3 {
+    padding: 12px;
+    font-size: 16px;
+    color: white;
+}
+
+.even-box h3 {
+    background: #198754;
+}
+
+.odd-box h3 {
+    background: #ffc107;
+    color: #333;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 18px;
+    }
+
+    .result-container {
+        grid-template-columns: 1fr;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .filter-buttons {
+        flex-wrap: wrap;
+    }
+}

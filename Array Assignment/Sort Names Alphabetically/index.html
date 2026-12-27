@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort Names Alphabetically</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Sort Names Alphabetically</h1>
+
+        <p class="subtitle">
+            Add names and arrange them in alphabetical order.
+        </p>
+
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter a name..."
+            >
+
+            <button class="add-btn" onclick="addName()">
+                Add Name
+            </button>
+
+        </div>
+
+        <div class="buttons">
+
+            <button class="sort-btn" onclick="sortNames()">
+                Sort A - Z
+            </button>
+
+            <button class="reset-btn" onclick="resetNames()">
+                Reset
+            </button>
+
+        </div>
+
+        <div class="list-section">
+
+            <h3>Name List</h3>
+
+            <ul id="nameList">
+                <li class="empty">No names added yet.</li>
+            </ul>
+
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

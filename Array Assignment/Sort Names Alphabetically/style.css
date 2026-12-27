@@ -1,0 +1,148 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 550px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 18px;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.8;
+    transform: translateY(-2px);
+}
+
+.add-btn {
+    background: #2563eb;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.sort-btn {
+    flex: 1;
+    background: #16a34a;
+}
+
+.reset-btn {
+    flex: 1;
+    background: #dc2626;
+}
+
+.list-section {
+    margin-top: 25px;
+}
+
+h3 {
+    color: #333;
+    margin-bottom: 12px;
+}
+
+#nameList {
+    list-style: none;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+#nameList li {
+    padding: 13px 15px;
+    color: #333;
+    transition: 0.3s;
+}
+
+#nameList li:nth-child(odd) {
+    background: #f0f4ff;
+}
+
+#nameList li:nth-child(even) {
+    background: #ffffff;
+}
+
+#nameList li:hover:not(.empty) {
+    background: #dbeafe;
+    padding-left: 25px;
+}
+
+#nameList .empty {
+    color: #888;
+    text-align: center;
+}
+
+#message {
+    margin-top: 15px;
+    text-align: center;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    .input-section {
+        flex-direction: column;
+    }
+
+    .add-btn {
+        width: 100%;
+    }
+}

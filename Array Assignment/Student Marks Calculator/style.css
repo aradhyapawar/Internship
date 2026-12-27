@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 26px;
+}
+
+.container > p {
+    text-align: center;
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.input-section {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+button {
+    border: none;
+    padding: 12px 16px;
+    border-radius: 7px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.input-section button {
+    background: #2563eb;
+}
+
+h3 {
+    margin-top: 25px;
+    color: #333;
+}
+
+#marksList {
+    list-style: none;
+    margin-top: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#marksList li {
+    background: #e8efff;
+    color: #234a91;
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-weight: bold;
+}
+
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.calculate-btn {
+    flex: 1;
+    background: #16a34a;
+}
+
+.reset-btn {
+    flex: 1;
+    background: #dc2626;
+}
+
+.result-section {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f3f4f6;
+    border-radius: 10px;
+}
+
+.result-section h2 {
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.result-section p {
+    margin: 12px 0;
+    color: #444;
+    font-size: 16px;
+}
+
+.result-section span {
+    font-weight: bold;
+    color: #2563eb;
+}
