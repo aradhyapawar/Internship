@@ -1,0 +1,7 @@
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; font-family: Arial, sans-serif; background: #f3f6fb; }
+.container { width: min(90%, 560px); padding: 34px; text-align: center; background: white; border-radius: 14px; box-shadow: 0 8px 25px #17255418; }
+.sample-box { padding: 35px 15px; margin: 22px 0; border: 2px dashed #94a3b8; border-radius: 10px; background: #f8fafc; transition: .2s; }
+.highlight { background: #fef08a; border: 2px solid #ca8a04; color: #713f12; font-weight: bold; transform: scale(1.02); }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
+button { padding: 11px 14px; border: 0; border-radius: 8px; background: #2563eb; color: white; cursor: pointer; }

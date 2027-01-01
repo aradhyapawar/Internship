@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delete Table Rows</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Student Records</h1>
+    <p>Click Delete to remove a student row.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Name</th><th>Course</th><th>Action</th></tr></thead>
+        <tbody id="studentRows">
+          <tr><td>Aarav</td><td>MCA</td><td><button class="deleteBtn">Delete</button></td></tr>
+          <tr><td>Priya</td><td>MBA</td><td><button class="deleteBtn">Delete</button></td></tr>
+          <tr><td>Rohan</td><td>BCA</td><td><button class="deleteBtn">Delete</button></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p id="status" aria-live="polite"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
