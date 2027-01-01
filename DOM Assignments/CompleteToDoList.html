@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>To-Do List</title>
+<style>
+body{font-family:Arial,sans-serif;background:#eef2ff;padding:35px}
+main{max-width:600px;margin:auto;background:white;padding:28px;border-radius:14px;box-shadow:0 8px 25px #0001}
+.entry{display:flex;gap:8px}
+input{flex:1;min-width:0;padding:12px;border:1px solid #cbd5e1;border-radius:7px}
+button{border:0;border-radius:7px;padding:11px 15px;background:#4f46e5;color:white;cursor:pointer}
+ul{list-style:none;padding:0}
+li{display:flex;align-items:center;gap:10px;padding:12px;margin:9px 0;background:#f8fafc;border-radius:8px}
+li span{flex:1;overflow-wrap:anywhere}
+li.done span{text-decoration:line-through;color:#64748b}
+.delete{background:#dc2626}
+</style>
+</head>
+<body>
+<main>
+<h1>My To-Do List</h1>
+<div class="entry">
+<input id="taskInput" placeholder="Enter a task">
+<button id="addTask">Add Task</button>
+</div>
+<p id="summary">0 tasks</p>
+<ul id="taskList"></ul>
+</main>
+<script>
+const taskInput=document.getElementById("taskInput");
+const taskList=document.getElementById("taskList");
+const summary=document.getElementById("summary");
+function updateSummary(){
+    const total=taskList.children.length;
+    const completed=taskList.querySelectorAll("li.done").length;
+    summary.textContent=total+" tasks · "+completed+" completed";
+}
+function addTask(){
+    const text=taskInput.value.trim();
+    if(!text){alert("Please enter a task.");return;}
+    const item=document.createElement("li");
+    const checkbox=document.createElement("input");
+    checkbox.type="checkbox";
+    const label=document.createElement("span");
+    label.textContent=text;
+    const remove=document.createElement("button");
+    remove.textContent="Delete";
+    remove.className="delete";
+    checkbox.addEventListener("change",function(){
+        item.classList.toggle("done",checkbox.checked);
+        updateSummary();
+    });
+    remove.addEventListener("click",function(){
+        item.remove();
+        updateSummary();
+    });
+    item.append(checkbox,label,remove);
+    taskList.appendChild(item);
+    taskInput.value="";
+    taskInput.focus();
+    updateSummary();
+}
+document.getElementById("addTask").addEventListener("click",addTask);
+taskInput.addEventListener("keydown",function(event){
+    if(event.key==="Enter")addTask();
+});
+updateSummary();
+</script>
+</body>
+</html>

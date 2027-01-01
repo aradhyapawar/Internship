@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Simple Calculator</title>
+<style>
+body{font-family:Arial,sans-serif;background:#e2e8f0;display:grid;place-items:center;min-height:100vh;margin:0}
+.calculator{width:280px;background:#1e293b;padding:20px;border-radius:15px}
+#display{width:100%;box-sizing:border-box;height:55px;margin-bottom:12px;text-align:right;font-size:1.5rem;padding:10px;border:0;border-radius:7px}
+.keys{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+button{padding:15px 5px;border:0;border-radius:7px;font-size:1.1rem;cursor:pointer;background:#cbd5e1}
+.operator{background:#93c5fd}.equal{background:#22c55e}.clear{background:#f87171}
+</style>
+</head>
+<body>
+<div class="calculator">
+<input id="display" value="0" readonly>
+<div class="keys">
+<button class="clear" data-action="clear">C</button><button data-action="delete">DEL</button><button class="operator" data-value="/">÷</button><button class="operator" data-value="*">×</button>
+<button data-value="7">7</button><button data-value="8">8</button><button data-value="9">9</button><button class="operator" data-value="-">−</button>
+<button data-value="4">4</button><button data-value="5">5</button><button data-value="6">6</button><button class="operator" data-value="+">+</button>
+<button data-value="1">1</button><button data-value="2">2</button><button data-value="3">3</button><button class="equal" data-action="equals">=</button>
+<button data-value="0">0</button><button data-value=".">.</button>
+</div>
+</div>
+<script>
+const display=document.getElementById("display");
+let expression="";
+document.querySelector(".keys").addEventListener("click",function(event){
+    const button=event.target.closest("button");
+    if(!button)return;
+    if(button.dataset.action==="clear"){expression="";display.value="0";return;}
+    if(button.dataset.action==="delete"){expression=expression.slice(0,-1);display.value=expression||"0";return;}
+    if(button.dataset.action==="equals"){
+        try{
+            if(!/^[0-9+*/.() -]+$/.test(expression))throw new Error();
+            const result=Function('"use strict";return ('+expression+')')();
+            if(!Number.isFinite(result))throw new Error();
+            expression=String(result);display.value=expression;
+        }catch(error){display.value="Error";expression="";}
+        return;
+    }
+    expression+=button.dataset.value;
+    display.value=expression;
+});
+</script>
+</body>
+</html>
