@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="SkyCast home"><span class="brand-icon">☀</span> SkyCast</a>
+      <div class="unit-switch" aria-label="Temperature unit">
+        <button class="unit active" id="celsiusBtn">°C</button>
+        <button class="unit" id="fahrenheitBtn">°F</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR DAILY WEATHER</p>
+        <h1>Find your<br><span>forecast.</span></h1>
+        <p class="intro">Clear skies or rainy days, know what’s coming next.</p>
+        <form id="searchForm" class="search">
+          <span class="search-icon">⌕</span>
+          <input id="cityInput" type="text" placeholder="Search a city..." autocomplete="off" required>
+          <button type="submit">Search</button>
+        </form>
+        <button id="locationBtn" class="location-btn">◎ Use my current location</button>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="cloud cloud-one"></div>
+        <div class="cloud cloud-two"></div>
+        <div class="art-spark spark-one">✦</div>
+        <div class="art-spark spark-two">✧</div>
+      </div>
+    </section>
+
+    <div id="status" class="status" role="status">Loading weather...</div>
+
+    <section id="weatherContent" class="weather-content" hidden>
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">CURRENT WEATHER</p>
+          <h2 id="locationName">City</h2>
+          <p id="currentDate" class="muted"></p>
+        </div>
+        <div class="current-summary">
+          <div id="weatherEmoji" class="weather-emoji">☀️</div>
+          <div>
+            <div class="temperature"><span id="currentTemp">--</span><small id="tempUnit">°C</small></div>
+            <p id="weatherDescription" class="muted">Clear sky</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="metrics">
+        <article class="metric-card"><span class="metric-icon">💧</span><p>Humidity</p><strong id="humidity">--%</strong></article>
+        <article class="metric-card"><span class="metric-icon">💨</span><p>Wind speed</p><strong id="wind">-- km/h</strong></article>
+        <article class="metric-card"><span class="metric-icon">🌡️</span><p>Feels like</p><strong id="feelsLike">--°</strong></article>
+        <article class="metric-card"><span class="metric-icon">☁️</span><p>Cloud cover</p><strong id="cloudCover">--%</strong></article>
+      </div>
+
+      <section class="forecast-section">
+        <div class="section-heading compact">
+          <div><p class="eyebrow">THE WEEK AHEAD</p><h2>7-day forecast</h2></div>
+        </div>
+        <div id="forecast" class="forecast-list"></div>
+      </section>
+    </section>
+
+    <footer>Made for brighter days <span>✦</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
